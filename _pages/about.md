@@ -19,6 +19,6 @@ I am a 5th year PhD student in the [3DL lab](https://threedle.cs.uchicago.edu/) 
 
 My research is on applied AI for geometry processing and 3D generation, and I have explored many different avenues (2D priors, hypernetworks/diffusion modeling, differentiable geometry solvers) towards this. 
 
-I am currently on a gap year working as a research engineer at [Thrixel](https://thrixel.com/).
+I am currently on a gap year leading the robotics simulation effort at [Thrixel](https://thrixel.com/).
 
-In my free time I enjoy being physically active, watching movies, listening to podcasts, and cooking.
+In my free time I enjoy playing volleyball, watching movies, listening to podcasts, and cooking.
